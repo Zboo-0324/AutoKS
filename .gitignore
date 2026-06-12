@@ -34,5 +34,4 @@ Desktop.ini
 .DS_Store
 
 # Build artifacts
-*.spec
 *.exe
