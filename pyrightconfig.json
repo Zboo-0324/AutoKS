@@ -1,0 +1,6 @@
+{
+    "pythonVersion": "3.11",
+    "pythonPath": ".venv/Scripts/python.exe",
+    "venvPath": ".venv",
+    "venv": ".venv"
+}

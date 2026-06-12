@@ -1,0 +1,10 @@
+DrissionPage>=1.0
+PySide6>=6.6
+PySide6-Fluent-Widgets>=1.5
+loguru>=0.7
+Pillow>=10.0
+requests>=2.31
+cryptography>=42.0
+
+# 打包（可选）
+PyInstaller>=6.0
